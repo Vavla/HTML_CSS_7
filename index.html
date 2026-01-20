@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html >
+<head>
+ <meta charset="utf-8">
+ <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ <div class="task">
+ <img src="images/1.png" alt="img" id="img1">
+ <br>
+ <label><input type="radio" name="type" id="radio1" checked> гипотенуза и угол</label>
+ <label><input type="radio" name="type" id="radio2"> катет и противолежащий угол</label>
+ <input type="button" id="show" value="Показать">
+ <div class="input">
+ <form id="data">
+ <p>
+ <label id="label1">c =
+ <input type="number" id="input1" min=0 max=200>
+ </label>
+ </p>
+ <p>
+ <label>alpha =
+ <input type="number" id="input2" min=0 max=200>
+ </label>
+ </p>
+ <p id="search">
+ Найти: <br>
+ <label id="check1"><input type="checkbox" id="task1" > неизвестные углы</label></br>
+ <label id="check2"><input type="checkbox" id="task2"> радиус описанной окружности</label></br>
+ <label id="check3"><input type="checkbox" id="task3"> площадь</label>
+ </p>
+ <p>
+ <input type="button" value="Вычислить" id="calculate">
+ <input type="button" value="Очистить" id="clear">
+ </p>
+ </form>
+ </div>
+ <div id="output">
+ </div>
+ </div>
+</body>
+<script src="program.js"> </script>
+</html>

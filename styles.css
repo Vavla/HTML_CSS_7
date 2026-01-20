@@ -1,0 +1,6 @@
+.error {
+ border: solid thin red;
+}
+.error-text {
+    color: red;
+}
